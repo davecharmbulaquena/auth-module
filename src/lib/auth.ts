@@ -6,7 +6,6 @@ import { signInWithEmailAndPassword } from 'firebase/auth'
 import { auth } from './firebase'
 import { getAuthErrorMessage } from './firebase'
 
-// Validate required environment variables
 if (!process.env.NEXTAUTH_SECRET) {
   throw new Error('NEXTAUTH_SECRET environment variable is required')
 }
